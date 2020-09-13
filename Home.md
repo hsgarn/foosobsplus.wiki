@@ -109,7 +109,7 @@ Bugs:
 * Undo past a XPSM works, but does not show the history. May need to make memento for statsentrypanel
 * How to handle an informal timeout (e.g. was that legal discussion)
 * Reset All, reset game counts should reset currentGameNumber and repaint game tables. Same with Clear button in team panels
-* 
+
 Impactful:
 * Handle Penalties (too many timeouts, 3 walls, etc) - no clue what to do here.  Penalty window? or add to Team panels?
 * Put Clear stats in Stat History and make undo work for it.
@@ -118,7 +118,7 @@ Impactful:
 * Make Start Match button alternate to End Match and when pressed, it logs match info to database.
 * Database??? - https://www.oracle.com/technical-resources/articles/java/db-desktop-apps.html
 * #10 Show who took time out for parameter number of seconds or until ball back in play
-* 
+
 Beneficial:
 * Need 4th character for TimeOut??? (so far no)
 * Allow Action Position vs Position Action - paramaterize?
@@ -126,7 +126,7 @@ Beneficial:
 * Add legend to Help
 * Add Win by last game only parameter and logic
 * Incrementing score should unpause match??? since it restarts and unpauses the last score timer.  maybe it should not unpause the last score timer???
-* 
+
 Undecided:
 * Split out 5 bar passing?
 * Aces Stats - how to determine aces - what is an ace?
@@ -134,7 +134,7 @@ Undecided:
 * Code Settings Page (allow setting of stat codes if they don't like the default)
 * Add handicap match checkbox parameter and Points to win for each team (team 1 - 9 points, team 2 - 5 points)
 * change statsDisplayPanel to a table??
-* 
+
 Rejected:
 * Add match time to game Table Window Panel - already have match time as separate file and not a nice way to add to table.
 * Time since last score - each team: (Reject since already have times as windows)
