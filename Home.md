@@ -105,6 +105,7 @@ Commands: (These are just like hitting the corrsponding buttons in the UI)
 * xpra - push reset all
 
 To Do:
+
 Bugs:
 * Undo past a XPSM works, but does not show the history. May need to make memento for statsentrypanel
 * How to handle an informal timeout (e.g. was that legal discussion)
