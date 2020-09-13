@@ -106,12 +106,12 @@ Commands: (These are just like hitting the corrsponding buttons in the UI)
 
 To Do:
 
-* Bugs:
+* * Bugs:
 * Undo past a XPSM works, but does not show the history. May need to make memento for statsentrypanel
 * How to handle an informal timeout (e.g. was that legal discussion)
 * Reset All, reset game counts should reset currentGameNumber and repaint game tables. Same with Clear button in team panels
 
-* Impactful:
+* * Impactful:
 * Handle Penalties (too many timeouts, 3 walls, etc) - no clue what to do here.  Penalty window? or add to Team panels?
 * Put Clear stats in Stat History and make undo work for it.
 * Write Game Scores
@@ -120,7 +120,7 @@ To Do:
 * Database??? - https://www.oracle.com/technical-resources/articles/java/db-desktop-apps.html
 * #10 Show who took time out for parameter number of seconds or until ball back in play
 
-* Beneficial:
+* * Beneficial:
 * Need 4th character for TimeOut??? (so far no)
 * Allow Action Position vs Position Action - paramaterize?
 * Settings - Prevent same letter for two mnemonics
@@ -128,7 +128,7 @@ To Do:
 * Add Win by last game only parameter and logic
 * Incrementing score should unpause match??? since it restarts and unpauses the last score timer.  maybe it should not unpause the last score timer???
 
-* Undecided:
+* * Undecided:
 * Split out 5 bar passing?
 * Aces Stats - how to determine aces - what is an ace?
 * Match winner show team name or forward/goalie name - or parameter so user decides - if team names blank, show f/g names and vice versa
@@ -136,7 +136,7 @@ To Do:
 * Add handicap match checkbox parameter and Points to win for each team (team 1 - 9 points, team 2 - 5 points)
 * change statsDisplayPanel to a table??
 
-* Rejected:
+* * Rejected:
 * Add match time to game Table Window Panel - already have match time as separate file and not a nice way to add to table.
 * Time since last score - each team: (Reject since already have times as windows)
 *    c. Write times to files - not wanting to do this - concerns of speed/io issues - but can let filename control (if empty - do not write)
