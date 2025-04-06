@@ -104,46 +104,4 @@ Commands: (These are just like hitting the corrsponding buttons in the UI)
 * xprr - push reset reset/warns
 * xpra - push reset all
 
-To Do:
-
--Bugs:
-* Undo past a XPSM works, but does not show the history. May need to make memento for statsentrypanel
-* How to handle an informal timeout (e.g. was that legal discussion)
-* Reset All, reset game counts should reset currentGameNumber and repaint game tables. Same with Clear button in team panels
-
--Impactful:
-* Handle Penalties (too many timeouts, 3 walls, etc) - no clue what to do here.  Penalty window? or add to Team panels?
-* Put Clear stats in Stat History and make undo work for it.
-* Write Game Scores
-* Add Game Scores file names to files window (maybe make one file to hold entire game table for use in reloading/saving)
-* Make Start Match button alternate to End Match and when pressed, it logs match info to database.
-* Database??? - https://www.oracle.com/technical-resources/articles/java/db-desktop-apps.html
-* #10 Show who took time out for parameter number of seconds or until ball back in play
-
--Beneficial:
-* Need 4th character for TimeOut??? (so far no)
-* Allow Action Position vs Position Action - paramaterize?
-* Settings - Prevent same letter for two mnemonics
-* Add legend to Help
-* Add Win by last game only parameter and logic
-* Incrementing score should unpause match??? since it restarts and unpauses the last score timer.  maybe it should not unpause the last score timer???
-
--Undecided:
-* Split out 5 bar passing?
-* Aces Stats - how to determine aces - what is an ace?
-* Match winner show team name or forward/goalie name - or parameter so user decides - if team names blank, show f/g names and vice versa
-* Code Settings Page (allow setting of stat codes if they don't like the default)
-* Add handicap match checkbox parameter and Points to win for each team (team 1 - 9 points, team 2 - 5 points)
-* change statsDisplayPanel to a table??
-
--Rejected:
-* Add match time to game Table Window Panel - already have match time as separate file and not a nice way to add to table.
-* Time since last score - each team: (Reject since already have times as windows)
-*    c. Write times to files - not wanting to do this - concerns of speed/io issues - but can let filename control (if empty - do not write)
-*    d. Add filesnames in files settings screen
-* Add game winner pointer (similar to LastScored) - game table shows game winners
-* Add match winner pointer (similar to LastScored) - game table shows match winner
-* Game Time Start/Stop/Reset - Maybe make minutes only for match/game timers?? - Start Game already resets Game time. Pause Match pauses game timer. 
-
-
 
